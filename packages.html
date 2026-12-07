@@ -34,6 +34,30 @@
     </div>
   </section>
 
+  <section class="section alt" id="desktop">
+    <div class="container two-col" style="align-items: start;">
+      <div>
+        <span class="kicker">Roam Desktop</span>
+        <h2 style="margin-top: 14px;">Manage packages in the app</h2>
+        <p style="color: var(--muted); margin-top: 12px;">The desktop app ships a package manager window, so the whole list below is available without a terminal. It edits the same store as the CLI — install in one, see it in the other.</p>
+        <ul class="feature-list ordered" style="margin-top: 22px;">
+          <li><strong>Open Packages</strong> — <span class="nowrap">macOS: menu bar → <em>Roam ▸ Packages…</em> (<kbd>⇧⌘P</kbd>)</span>; Windows and Linux: <em>File ▸ Packages</em> (<kbd>Ctrl+Shift+P</kbd>).</li>
+          <li><strong>Add package</strong> — paste an npm name (optionally <code>name@version</code>), a git URL (<code>owner/repo</code>, <code>https://…</code>, <code>git@host:path</code>), or a local <code>./path</code>.</li>
+          <li><strong>Update or remove</strong> — <em>Update</em> on a row, or <em>Update all</em>; <em>Remove</em> uninstalls. npm and git output streams into the <em>Activity log</em>, which you can copy.</li>
+          <li><strong>Restart when offered</strong> — a finished change offers to restart open sessions; otherwise it applies the next time you start one.</li>
+          <li><strong>Package tools</strong> — npm and git are auto-detected on <code>PATH</code>. Switch to <em>Manual path</em> when your binaries live elsewhere (nvm, Homebrew, a custom install).</li>
+        </ul>
+      </div>
+      <div class="spec">
+        <div class="spec-row"><span>Where packages live</span><span><code>~/.pi/agent</code></span></div>
+        <div class="spec-row"><span>Shared by</span><span>every profile and tab</span></div>
+        <div class="spec-row"><span>Same store as</span><span><code>roam install</code> / <code>roam list</code></span></div>
+        <div class="spec-row"><span>Row badges</span><span>source (<code>npm</code>/<code>git</code>) and scope (<code>user</code>)</span></div>
+        <div class="spec-row"><span>Needs</span><span>npm for npm packages, git for repo packages</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="container">
       <div class="section-head">
