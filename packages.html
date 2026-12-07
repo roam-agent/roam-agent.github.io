@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roam Packages — CLI, SDK, and extensions</title>
+<meta name="description" content="Official Roam packages: the roam CLI, the roam-sdk library, and the roam-computer-use extension that lets agents observe and operate desktop apps.">
+<script src="assets/theme-init.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="logo">R</span> Roam</a>
+    <nav class="main-nav">
+      <a href="cli.html">CLI</a>
+      <a href="sdk.html">SDK</a>
+      <a href="packages.html" class="active">Packages</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="https://www.npmjs.com/org/roam-agent" data-keep aria-label="npm" class="npm-link"><svg viewBox="0 0 16 16" width="16" height="16" role="img" aria-hidden="true"><rect width="16" height="16" rx="3" fill="#CB3837"/><rect x="3" y="3" width="10" height="10" fill="#fff"/><path fill="#CB3837" d="M4.6 5.2h6.8v1.6h-1.6v4.6H8.2V6.8H6.2v4.6H4.6z"/></svg><span>npm</span></a>
+      <a href="https://github.com/roam-agent" data-keep aria-label="GitHub" class="github-link"><svg viewBox="0 0 24 24" width="16" height="16" role="img" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a>
+      <a class="nav-cta" href="guide.html">Get Started</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="kicker">Packages · npm &amp; extensions</span>
+      <h1>Official <span class="accent">Roam packages</span></h1>
+      <p class="lede">Every layer of Roam ships as a package: the CLI you type into, the SDK you embed in your own app, and extensions that extend what the agent can do.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Package list</h2>
+        <p>Three official packages today — install the CLI globally, add the SDK to a project, or install an extension into Roam.</p>
+      </div>
+
+      <div class="pkg-list">
+
+        <!-- computer-use -->
+        <article class="pkg">
+          <div class="pkg-head">
+            <h3><code>@roam-agent/roam-computer-use</code></h3>
+            <span class="pill pill-new">New</span>
+            <span class="pill">Extension</span>
+          </div>
+          <p>Lets Roam agents see and operate desktop apps. An agent can find an open window, read it as an outline of buttons, fields, and text, then click, type, scroll, and wait for the interface to change — on macOS 14+ and Windows, with Linux support through the accessibility bus. Most useful when an app has no API, MCP server, or CLI of its own.</p>
+          <p class="pkg-meta">Tools: <code>find_roots</code> · <code>observe_ui</code> · <code>search_ui</code> · <code>expand_ui</code> · <code>inspect_ui</code> · <code>act_ui</code> · <code>read_text</code> · <code>wait_for</code></p>
+          <div class="code pkg-code">
+            <div class="code-bar"><span>install extension</span><button class="copy-btn" data-copy>Copy</button></div>
+            <pre>roam install npm:@roam-agent/roam-computer-use</pre>
+          </div>
+          <div class="pkg-links">
+            <a href="https://github.com/roam-agent/roam-computer-use">GitHub repo</a>
+            <a href="https://www.npmjs.com/package/@roam-agent/roam-computer-use">View on npm</a>
+            <a href="https://github.com/roam-agent/roam-computer-use/blob/main/docs/content/docs/tutorials/getting-started.mdx">Getting-started tutorial</a>
+          </div>
+        </article>
+
+        <!-- CLI -->
+        <article class="pkg">
+          <div class="pkg-head">
+            <h3><code>@roam-agent/roam</code></h3>
+            <span class="pill">CLI</span>
+          </div>
+          <p>The full Roam override layer in the terminal: interactive sessions, profiles, extensions, hooks, memory, subagents, plan mode, and web search. One global install, then the <code>roam</code> command is your agent. Requires Node.js 22.19 or newer.</p>
+          <div class="code pkg-code">
+            <div class="code-bar"><span>install CLI</span><button class="copy-btn" data-copy>Copy</button></div>
+            <pre>npm install -g @roam-agent/roam</pre>
+          </div>
+          <div class="pkg-links">
+            <a href="cli.html">CLI overview</a>
+            <a href="https://github.com/roam-agent/roam">GitHub repo</a>
+            <a href="https://www.npmjs.com/package/@roam-agent/roam">View on npm</a>
+          </div>
+        </article>
+
+        <!-- SDK -->
+        <article class="pkg">
+          <div class="pkg-head">
+            <h3><code>@roam-agent/roam-sdk</code></h3>
+            <span class="pill">Library</span>
+          </div>
+          <p>The embeddable form of Roam for host apps: start a full session in one call, bridge dialogs and Bash to your own UI, and manage profiles, packages, MCP servers, and auth programmatically. Re-exports the complete <code>pi-coding-agent</code> API, so you depend on one package, never two.</p>
+          <div class="code pkg-code">
+            <div class="code-bar"><span>install SDK</span><button class="copy-btn" data-copy>Copy</button></div>
+            <pre>npm install @roam-agent/roam-sdk</pre>
+          </div>
+          <div class="pkg-links">
+            <a href="sdk.html">SDK overview</a>
+            <a href="sdk-api.html">API reference</a>
+            <a href="https://github.com/roam-agent/roam">GitHub repo</a>
+            <a href="https://www.npmjs.com/package/@roam-agent/roam-sdk">View on npm</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="note" style="margin-top: 26px;">Looking for the native app? <a href="desktop.html">Roam Desktop</a> bundles this same layer with a GUI — download it from the releases page.</div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container two-col">
+      <div>
+        <h2>Managing extensions</h2>
+        <p style="color: var(--muted);">Extensions are npm packages that add tools, skills, and commands to every Roam session — in the CLI, the desktop app, and any SDK host. Install once and Roam records the source in your profile settings.</p>
+        <ul class="feature-list" style="margin-top: 18px;">
+          <li><strong>Install</strong> — <code>roam install npm:&lt;package&gt;</code> adds the source to settings.</li>
+          <li><strong>List</strong> — <code>roam list</code> shows every installed extension.</li>
+          <li><strong>Remove</strong> — <code>roam remove npm:&lt;package&gt;</code> (alias <code>uninstall</code>) takes it back out.</li>
+          <li><strong>Toggle</strong> — <code>roam config</code> opens a TUI to enable or disable package resources.</li>
+        </ul>
+      </div>
+      <div class="code">
+        <div class="code-bar"><span>terminal</span><button class="copy-btn" data-copy>Copy</button></div>
+        <pre><span class="c"># install an extension</span>
+roam <span class="f">install</span> npm:@roam-agent/roam-computer-use
+
+<span class="c"># see what is installed</span>
+roam <span class="f">list</span>
+
+<span class="c"># enable or disable resources</span>
+roam <span class="f">config</span>
+
+<span class="c"># remove it again</span>
+roam <span class="f">remove</span> npm:@roam-agent/roam-computer-use</pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="text-align:center;">
+      <h2>Give your agent hands</h2>
+      <p style="color:var(--muted);max-width:560px;margin:12px auto 28px;">Install <code>roam-computer-use</code>, grant Accessibility and Screen Recording on macOS, and let Roam drive the app you are staring at.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/roam-agent/roam-computer-use#install">Install computer use</a>
+        <a class="btn btn-ghost" href="guide.html">Start with the CLI →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span class="brand-line"><span class="logo">R</span> Roam — built on the pi coding agent.</span>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
