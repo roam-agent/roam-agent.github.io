@@ -238,6 +238,7 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .pkg-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 16px; font-size: 0.9rem; }
 .pkg-links a::after { content: " \2197"; font-size: 0.78em; opacity: 0.7; }
 .pkg-links a[href$=".html"]::after { content: " \2192"; }
+.grid-3.writing .card h3 { margin-top: 0; }
 
 /* ---------- Code blocks ---------- */
 .code {
